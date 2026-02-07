@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GLOBAL BACKGROUND + TEXT */
+body {
+  background: radial-gradient(
+    1200px circle at top,
+    #0f172a 0%,
+    #020617 60%
+  );
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+/* GLOBAL SMOOTHNESS */
+* {
+  transition: background-color 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease,
+              transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+/* TEXT SELECTION */
+::selection {
+  background: #2563eb;
+  color: white;
+}
+/* Glass cards */
+.glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.01)
+  );
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Subtle hover lift */
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
