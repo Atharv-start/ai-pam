@@ -1,9 +1,7 @@
 # 🤖 AI-PAM
 ### AI Powered Personal Assistant Manager
 
-🔗 **Live Demo:**
-Add your deployment link here  
-Example: https://ai-pam.vercel.app
+
 
 ---
 
@@ -152,8 +150,7 @@ npm run build
 Frontend: Vercel or Netlify  
 Backend: Render or Railway  
 
-Live URL:  
-Add deployment link here
+
 
 ---
 
